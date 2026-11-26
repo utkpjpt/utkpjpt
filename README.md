@@ -13,7 +13,7 @@
     <a href="https://github.com/utkpjpt/MELORA">
       <img src="https://img.shields.io/badge/View_Repository-MELORA-5268D8?style=for-the-badge&logo=github&logoColor=white" alt="View MELORA Repository">
     </a>
-    <a href="https://github.com/utkpjpt/MELORA/releases/latest/download/MELORA-v1-arm64.apk">
+    <a href="https://github.com/utkpjpt/MELORA/releases/latest/download/MELORA-v1-universal.apk">
       <img src="https://img.shields.io/badge/Download_APK-Version_1-E53935?style=for-the-badge&logo=android&logoColor=white" alt="Download MELORA APK">
     </a>
   </p>
